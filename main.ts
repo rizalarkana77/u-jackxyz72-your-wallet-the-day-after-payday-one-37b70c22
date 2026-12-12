@@ -1,5 +1,6 @@
-// The wallet speaks the day after payday: Rp7.300 left, a fridge
-// installment receipt, and the fourth broken promise to save.
+// The wallet speaks the day after payday: sultan yesterday, today
+// Rp7.300, a fridge installment receipt, and a saving promise
+// broken for the fourth month in a row.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
